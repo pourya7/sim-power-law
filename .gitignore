@@ -1,0 +1,38 @@
+# Build artifacts
+/build/
+
+# vcpkg per-project install trees (can be very large)
+# This project created build/vcpkg_installed during configure/build
+/build/vcpkg_installed/
+/vcpkg_installed/
+
+# vcpkg temporary/build trees & downloads (if ever checked in)
+/buildtrees/
+/downloads/
+/packages/
+
+# CMake files and caches
+CMakeCache.txt
+/CMakeFiles/
+/cmake_install.cmake
+/Makefile
+
+# Compiled binaries and object files
+*.exe
+*.dll
+*.obj
+*.o
+*.lib
+*.a
+*.pdb
+
+# Editor/IDE
+.vscode/
+*.user
+*.suo
+
+# Logs
+*.log
+
+# Keep manifest and build scripts tracked
+# (do NOT ignore: vcpkg.json, CMakeLists.txt, build.ps1)
